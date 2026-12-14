@@ -1,2 +1,3 @@
+pushing ti github
 cloning
 this is testing the file
